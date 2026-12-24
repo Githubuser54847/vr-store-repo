@@ -1,4 +1,15 @@
 {
   "name": "My Central Repo",
-  "games": []
+  "games": [
+    {
+      "id": "gay.yes.h",
+      "name": "FanGametest1",
+      "version": "0.0.4",
+      "versionCode": 1,
+      "description": "Gorilla Tag fangame test",
+      "apkUrl": "https://github.com/Githubuser54847/vr-store-repo/releases/download/v1/Fantgametest0.0.4.apk",
+      "sha256": "c329d43b10e0a20211d4dfff50ee2f7058b08978d9bc7cb69a9fed402a686ce0",
+      "size": 49852478
+    }
+  ]
 }

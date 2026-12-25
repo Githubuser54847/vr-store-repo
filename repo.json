@@ -2,6 +2,16 @@
   "name": "My Central Repo",
   "games": [
     {
+      "id": "h.test.company",
+      "name": "MonkiniumPatched",
+      "version": "0.0.7",
+      "versionCode": 1,
+      "description": "",
+      "apkUrl": "https://github.com/Githubuser54847/vr-store-repo/releases/download/2462456/goonhutapk.apk",
+      "sha256": "83b3d8ea060b23b851e20cfbb9066cd7f147d78fe78612ed62e237cc50b050a1",
+      "size": 65808669
+    },
+    {
       "id": "com.AnotherAxiom.GorillaTag",
       "name": "Gorilla Tag",
       "version": "1.0.1",

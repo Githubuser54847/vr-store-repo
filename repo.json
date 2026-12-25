@@ -12,6 +12,16 @@
       "size": 65808669
     },
     {
+      "id": "com.hcompany.htag",
+      "name": "htag",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "description": "",
+      "apkUrl": "https://github.com/Githubuser54847/vr-store-repo/releases/download/56e5665/simpletag1.apk",
+      "sha256": "c2c4431f175f3b197cd3962d8a351c4a88396bcd876fa962ff06932ce65113cb",
+      "size": 63670764
+    },
+    {
       "id": "com.AnotherAxiom.GorillaTag",
       "name": "Gorilla Tag",
       "version": "1.0.1",

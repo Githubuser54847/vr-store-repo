@@ -10,16 +10,6 @@
       "apkUrl": "https://github.com/Githubuser54847/vr-store-repo/releases/download/v1.1/GorillaTag101.apk",
       "sha256": "498ee88ccc543a99d189be0b59597064f6007f71c08ac538369bf3b0e5b0b650",
       "size": 70105634
-    },
-    {
-      "id": "gay.yes.h",
-      "name": "FanGametest1",
-      "version": "0.0.4",
-      "versionCode": 1,
-      "description": "ggg",
-      "apkUrl": "https://github.com/Githubuser54847/vr-store-repo/releases/download/v1/Fantgametest0.0.4.apk",
-      "sha256": "c329d43b10e0a20211d4dfff50ee2f7058b08978d9bc7cb69a9fed402a686ce0",
-      "size": 49852478
     }
   ]
 }

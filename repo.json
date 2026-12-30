@@ -22,6 +22,16 @@
       "size": 63670764
     },
     {
+      "id": "com.hcompany.KuKirinTag",
+      "name": "KuKirinTag",
+      "version": "1.1.15",
+      "versionCode": 1,
+      "description": "Initial release,no multiplayer\r\n+Added KuKirin G4",
+      "apkUrl": "https://github.com/Githubuser54847/vr-store-repo/releases/download/3563456456/KuKirinTag.apk",
+      "sha256": "adbb0ec3c0d2cbaff8d69afb517ea7f3d492340fd8d40b08b367ac3e3ecb6863",
+      "size": 175863380
+    },
+    {
       "id": "com.AnotherAxiom.GorillaTag",
       "name": "Gorilla Tag",
       "version": "1.0.1",
